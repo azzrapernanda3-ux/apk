@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eb_primary">#1F4068</color>
+    <color name="eb_primary_dark">#162B47</color>
+    <color name="eb_accent">#E94560</color>
+    <color name="eb_on_primary">#FFFFFF</color>
+    <color name="eb_bg">#F4F6FB</color>
+    <color name="eb_text">#1D2433</color>
+    <color name="eb_text_dim">#6C7793</color>
+    <color name="eb_warning_bg">#7A1F1F</color>
+    <color name="eb_warning_fg">#FFFFFF</color>
+</resources>
