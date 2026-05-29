@@ -1,0 +1,24 @@
+# Android / IntelliJ / Gradle
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# PHP / IDE
+server/vendor/
+server/.env
+server/.env.*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
