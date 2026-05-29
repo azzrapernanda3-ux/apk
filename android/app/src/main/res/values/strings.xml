@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Exam Browser</string>
+
+    <!-- main / states -->
+    <string name="state_loading">Memuat konfigurasi…</string>
+    <string name="state_disabled_title">Exam Browser belum diaktifkan</string>
+    <string name="state_disabled_body">Exam Browser belum diaktifkan oleh guru/admin. Hubungi pengawas ujian Anda.</string>
+    <string name="state_error_title">Tidak bisa memulai</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="kiosk_banner">Mode aman penuh (Kiosk / Device Owner) belum aktif. Aplikasi berjalan dalam mode proteksi standar.</string>
+
+    <!-- webview / actions -->
+    <string name="exit_fab_desc">Keluar dari Exam Browser</string>
+    <string name="toast_back_blocked">Tombol Back dinonaktifkan selama ujian.</string>
+    <string name="toast_blocked_domain">URL diblokir oleh kebijakan Exam Browser.</string>
+    <string name="toast_download_started">Mengunduh berkas…</string>
+    <string name="toast_download_failed">Gagal memulai unduhan.</string>
+
+    <!-- blocked domain dialog -->
+    <string name="blocked_title">URL diblokir</string>
+    <string name="blocked_message_fmt">Domain %1$s tidak diizinkan selama ujian.</string>
+    <string name="action_ok">OK</string>
+
+    <!-- PIN dialog -->
+    <string name="pin_dialog_title">Masukkan PIN keluar</string>
+    <string name="pin_dialog_hint">PIN dari guru/pengawas</string>
+    <string name="pin_error_invalid">PIN salah. Hubungi pengawas.</string>
+    <string name="action_validate">Validasi</string>
+    <string name="action_cancel">Batal</string>
+
+    <!-- violation screen -->
+    <string name="violation_title">Pelanggaran Terdeteksi</string>
+    <string name="violation_reason_fmt">Jenis: %1$s</string>
+    <string name="violation_resume">Lanjutkan Ujian</string>
+    <string name="violation_exit">Keluar (Masukkan PIN)</string>
+</resources>

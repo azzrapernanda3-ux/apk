@@ -1,0 +1,10 @@
+# Route /api/exam-browser/<endpoint> -> index.php/<endpoint>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)$ index.php/$1 [L,QSA]
+
+# Never serve the local config or shared bootstrap as plain files.
+<FilesMatch "^(config\.local\.php|_common\.php)$">
+    Require all denied
+</FilesMatch>

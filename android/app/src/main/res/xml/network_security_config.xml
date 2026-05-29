@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Only encrypted traffic to the CBT server. Cleartext is disabled
+         globally; if you need a staging environment, add a debug-overrides
+         block below that's stripped from release. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">masalwashliyahstabat.sch.id</domain>
+    </domain-config>
+</network-security-config>
