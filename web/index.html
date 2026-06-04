@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Exam Browser CBT — WebView Android Exam Browser yang aman untuk ujian berbasis komputer di Mas Al-Washliyah Stabat." />
+  <title>Exam Browser CBT — Mas Al-Washliyah Stabat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#hero">
+      <span class="nav__logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+      </span>
+      <span>Exam<b>Browser</b></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#features">Fitur</a>
+      <a href="#how">Cara Kerja</a>
+      <a href="#stats">Statistik</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="btn btn--primary nav__cta" href="#cta">Mulai</a>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content reveal">
+      <span class="pill"><span class="pill__dot"></span> Aman • Terkunci • Anti-Curang</span>
+      <h1 class="hero__title">
+        Ujian Online <span class="grad-text">Tanpa Celah</span> Kecurangan
+      </h1>
+      <p class="hero__sub">
+        Exam Browser CBT mengunci perangkat siswa dalam mode kiosk, memblokir aplikasi lain,
+        dan memicu alarm anti-curang secara otomatis. Dirancang untuk CBT
+        <strong>Mas Al-Washliyah Stabat</strong>.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary btn--lg" href="#cta">Unduh APK <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost btn--lg" href="#how">Lihat Cara Kerja</a>
+      </div>
+      <div class="hero__trust">
+        <div class="avatars" aria-hidden="true">
+          <span>AW</span><span>SM</span><span>BP</span><span>+</span>
+        </div>
+        <p>Dipercaya untuk <strong id="trustCount">1.200+</strong> sesi ujian</p>
+      </div>
+    </div>
+
+    <!-- Device mockup -->
+    <div class="hero__device reveal" aria-hidden="true">
+      <div class="phone tilt" id="phone">
+        <div class="phone__notch"></div>
+        <div class="phone__screen">
+          <div class="phone__status">
+            <span>09:41</span>
+            <span class="phone__lock">🔒 Mode Ujian</span>
+          </div>
+          <div class="phone__card">
+            <p class="phone__label">SOAL 12 / 40</p>
+            <div class="phone__bar"><i style="width:30%"></i></div>
+            <p class="phone__q">Manakah ibu kota provinsi Sumatera Utara?</p>
+            <ul class="phone__opts">
+              <li class="is-active">A. Medan</li>
+              <li>B. Padang</li>
+              <li>C. Banda Aceh</li>
+              <li>D. Pekanbaru</li>
+            </ul>
+          </div>
+          <button class="phone__exit">Keluar (PIN)</button>
+        </div>
+      </div>
+      <div class="float-chip float-chip--alarm">🔔 Alarm anti-curang</div>
+      <div class="float-chip float-chip--shield">🛡️ WebView terkunci</div>
+    </div>
+  </section>
+
+  <!-- LOGOS / MARQUEE -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>KIOSK MODE</span><span>•</span><span>DEVICE OWNER</span><span>•</span>
+      <span>RETROFIT</span><span>•</span><span>KOTLIN</span><span>•</span>
+      <span>PHP + MYSQL</span><span>•</span><span>ANTI-CHEAT</span><span>•</span>
+      <span>KIOSK MODE</span><span>•</span><span>DEVICE OWNER</span><span>•</span>
+      <span>RETROFIT</span><span>•</span><span>KOTLIN</span><span>•</span>
+      <span>PHP + MYSQL</span><span>•</span><span>ANTI-CHEAT</span><span>•</span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="section__head reveal">
+      <span class="kicker">Fitur Unggulan</span>
+      <h2>Semua yang dibutuhkan untuk ujian yang adil</h2>
+      <p>Proteksi berlapis dari level aplikasi hingga level perangkat.</p>
+    </div>
+    <div class="grid grid--features">
+      <article class="card reveal">
+        <div class="card__icon">🔒</div>
+        <h3>Mode Kunci Ujian</h3>
+        <p>Tombol Back ditelan, keluar hanya lewat tombol "Keluar" dengan PIN yang divalidasi server.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">🔔</div>
+        <h3>Alarm Anti-Curang</h3>
+        <p>Begitu aplikasi pindah ke latar belakang, alarm keras berbunyi & log pelanggaran terkirim.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">🛡️</div>
+        <h3>WebView Terhardening</h3>
+        <p>Whitelist domain, kontrol unduhan & unggahan file, serta penyimpanan DOM yang aman.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">📱</div>
+        <h3>Kiosk / Lock Task</h3>
+        <p>Saat menjadi Device Owner, perangkat benar-benar terkunci hanya untuk aplikasi ujian.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">⚙️</div>
+        <h3>Konfigurasi Server</h3>
+        <p>URL CBT, PIN, pesan peringatan, dan status alarm ditarik langsung dari server saat dibuka.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">📊</div>
+        <h3>Log Pelanggaran</h3>
+        <p>Setiap pelanggaran tercatat dengan waktu, ID perangkat, nama peserta, dan jenis pelanggaran.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--alt" id="how">
+    <div class="section__head reveal">
+      <span class="kicker">Cara Kerja</span>
+      <h2>Tiga langkah, ujian siap</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step__num">01</span>
+        <h3>Impor Database</h3>
+        <p>Jalankan <code>schema.sql</code> ke database CBT untuk membuat tabel <code>exam_browser_*</code>.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step__num">02</span>
+        <h3>Pasang Backend</h3>
+        <p>Salin folder <code>server/</code> ke instalasi CodeIgniter <code>maincbt/</code> yang ada.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step__num">03</span>
+        <h3>Build &amp; Provisi</h3>
+        <p>Build APK lewat <code>./gradlew assembleRelease</code> lalu jadikan Device Owner via ADB.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section" id="stats">
+    <div class="grid grid--stats">
+      <div class="stat reveal"><b class="count" data-target="1200" data-suffix="+">0</b><span>Sesi ujian aman</span></div>
+      <div class="stat reveal"><b class="count" data-target="99" data-suffix="%">0</b><span>Deteksi pindah aplikasi</span></div>
+      <div class="stat reveal"><b class="count" data-target="5" data-suffix="">0</b><span>API endpoint backend</span></div>
+      <div class="stat reveal"><b class="count" data-target="40" data-suffix="ms">0</b><span>Respon validasi PIN</span></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="section__head reveal">
+      <span class="kicker">FAQ</span>
+      <h2>Pertanyaan yang sering diajukan</h2>
+    </div>
+    <div class="faq">
+      <details class="faq__item reveal" open>
+        <summary>Apakah berjalan tanpa Device Owner?</summary>
+        <p>Ya. Ada mode <em>standard WebView protection</em> yang jalan di HP mana pun, dan mode <em>full kiosk</em> yang butuh provisi Device Owner via ADB.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Bagaimana alarm anti-curang dipicu?</summary>
+        <p>Saat aplikasi masuk latar belakang (<code>onPause</code>/<code>onStop</code>) sementara WebView aktif, alarm berbunyi dan peringatan layar penuh muncul.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Teknologi apa yang dipakai?</summary>
+        <p>Android (Kotlin + Retrofit + WebView) untuk klien, serta PHP/MySQL untuk backend dan endpoint manager.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Bisakah PIN keluar diubah?</summary>
+        <p>Bisa. PIN dikonfigurasi di server dan divalidasi secara real-time, jadi pengawas dapat mengubahnya kapan saja.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="cta__inner reveal">
+      <h2>Siap menjalankan ujian yang anti-curang?</h2>
+      <p>Pasang Exam Browser CBT dan kunci perangkat siswa dalam hitungan menit.</p>
+      <div class="cta__actions">
+        <a class="btn btn--primary btn--lg" href="https://github.com/azzrapernanda3-ux/apk" target="_blank" rel="noopener">Lihat Repository</a>
+        <a class="btn btn--ghost btn--lg" href="#features">Pelajari Fitur</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="#hero">
+          <span class="nav__logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <span>Exam<b>Browser</b></span>
+        </a>
+        <p class="footer__tag">WebView Exam Browser untuk CBT Mas Al-Washliyah Stabat.</p>
+      </div>
+      <div>
+        <h4>Produk</h4>
+        <a href="#features">Fitur</a>
+        <a href="#how">Cara Kerja</a>
+        <a href="#stats">Statistik</a>
+      </div>
+      <div>
+        <h4>Sumber</h4>
+        <a href="https://github.com/azzrapernanda3-ux/apk" target="_blank" rel="noopener">GitHub</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span>© <span id="year"></span> Exam Browser CBT. Dibuat dengan ❤ untuk pendidikan.</span>
+      <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑ Atas</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
